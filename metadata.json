@@ -1,0 +1,6 @@
+{
+  "name": "Zentora Auth",
+  "description": "100% offline, universal TOTP Authenticator Android app built with Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
